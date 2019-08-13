@@ -11,7 +11,7 @@ Latex racer is a game that will be similar to other typing games with a small ca
 5. Creating a list of different latex methods 
 
 # Wireframes 
-
+# https://wireframe.cc/Iy7hJN
 
 # Technologies 
 * MathJax (JS library for interpreting latex)
